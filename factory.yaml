@@ -1,0 +1,9 @@
+# Commands the software factory's coding agent may run in this repo.
+# Read from the default branch only; changing it on a feature branch has no effect.
+allowed_commands:
+  - "npm ci"
+  - "npm test"
+  - "npm run typecheck"
+  - "npm run build"
+  - "npx vitest"
+  - "npx tsc"
